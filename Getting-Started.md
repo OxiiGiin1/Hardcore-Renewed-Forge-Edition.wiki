@@ -4,7 +4,7 @@ Once you spawn into the world you will be confronted with some new UI's and item
 
 * Armor, Armor Toughness, Health and Hunger are all the same.
 
-* Thirst (above Armor Toughness bar) is a big one. If you don'y prioritize clean water you will suffer debuffs. Making everything else harder to do. If it gets to bad you won't be strong enough to fight back either.
+* Thirst (above Armor Toughness bar) is a big one. If you don't prioritize clean water you will suffer debuffs. Making everything else harder to do. If it gets to bad you won't be strong enough to fight back either.
 
 
 You will also spawn into the world with a ring and a necklace. The choice is yours to equip them in your curios slots or not.
