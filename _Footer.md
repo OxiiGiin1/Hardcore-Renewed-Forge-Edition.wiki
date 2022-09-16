@@ -1,1 +1,0 @@
-![](https://assets-global.website-files.com/6257adef93867e50d84d30e2/625eb5b481be18c7660c8de0_Discord-Logo%2BWordmark-Black.png)
