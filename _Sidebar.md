@@ -1,1 +1,0 @@
-[https://github.com/OxiiGiin1/HTB-Forge/wiki/Getting-Started](Getting Started)
