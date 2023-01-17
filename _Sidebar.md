@@ -1,0 +1,1 @@
+[Getting Started](https://github.com/OxiiGiin1/Hardcore-Renewed-Forge-Edition/wiki/Getting-Started)
