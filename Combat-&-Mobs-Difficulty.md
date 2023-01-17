@@ -26,6 +26,11 @@ increased damage from special weapon enchantments.
 Spirits also now include mobs such as blaze, ghast, phantom, vex, allay.
 * Arthropods and mobs with no special type
 
+***
+To top everything off I've also included the Enhanced Celestials mod. There are 3 new Moon Phases.
+* _Blood Moons_ are a lunar event that cranks up the monster spawn cap as well as preventing the player from sleeping! The mechanics of the blood moon are inspired by the spawn rate increase that occurs in [Terraria's Blood Moon]
+* _The Harvest Moon_ is a lunar which cranks up both the crop growth rate and crop drop rate!
+* _The Blue Moon_ is a lunar event that gives you the luck effect and increases the quality of loot in vanilla loot tables!
 
 
 
