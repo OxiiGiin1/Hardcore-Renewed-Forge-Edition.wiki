@@ -9,8 +9,7 @@ _Cursed Mode_ - If you choose to wear the ring you will be cursed with 7 curses.
 ***
 
 
-Bones - You will need to unalive some cute animals to acquire bones to make your first tools. Probably wondering how to craft a tool? Go smack some leaves to get sticks... in your 2x2 crafting grid you can place 4 sticks to make 1 plank... math is hard but you'll need 12 sticks to make a crafting table.
-
+Flint- You will need to craft a flint axe. You'll need flint, any type of flower and a stick.
 ***
 
 
