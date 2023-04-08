@@ -2,6 +2,9 @@ Everything in this mod pack has been changed or tweaked in some way. Combat has 
 
 The biggest change, and the one that will be the hardest to overcome, is Progressive Bosses. No longer are the days of just farming the Wither in the End. Each Wither killed and Ender Dragon (re)spawned will count towards a point of Difficulty. This makes them harder the next time they're spawned. Each point of difficulty increases the Bosses' stats and unlocks abilities.
 
+***
+
+
 Elder Guardians don't work like Wither and Ender Dragon. Instead, they get stronger for the current Ocean Monument whenever an Elder Guardian is killed. Also, the player cannot break or place blocks in the Monument area until all the Elder Guardians are defeated.
 
 Pillagers - Added new pillagers and better raid mechanics.
