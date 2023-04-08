@@ -8,10 +8,10 @@ Alternatively, in _Cursed Mode_, you can choose to wear the ring, which will cur
 
 Difficulty - In addition to all of this madness, the world becomes increasingly difficult.
 
-*If you sleep, the game becomes more difficult.
+* If you sleep, the game becomes more difficult.
 
-*If you defeat mobs, the game becomes more difficult.
+* If you defeat mobs, the game becomes more difficult.
 
-*If you explore, the game becomes more difficult.
+* If you explore, the game becomes more difficult.
 
 _Basically, the more you progress, the harder the game will get._
