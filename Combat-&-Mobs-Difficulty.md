@@ -7,9 +7,12 @@ The biggest change, and the one that will be the hardest to overcome, is Progres
 
 Elder Guardians don't work like Wither and Ender Dragon. Instead, they get stronger for the current Ocean Monument whenever an Elder Guardian is killed. Also, the player cannot break or place blocks in the Monument area until all the Elder Guardians are defeated.
 
+***
+
+
 Pillagers - Added new pillagers and better raid mechanics.
 
-Electromancer - A mage-type Illager which loves lightning and converting mobs. If you don't stop it fast, you might have to deal with charged creepers and even converted villagers.
+Electromancer - A mage-type Illager who loves lightning and converting mobs. If you don't stop it fast, you might have to deal with charged creepers and even converted villagers.
 Incinerator - An Illager that befriended a Blaze which allows it to spew fireballs.
 Inquisitor - Nobody expects them.
 Necromancer - An Illager that resurrects defeated raid mobs by using its own health, so you better make this one your priority, or else it might get more difficult.
