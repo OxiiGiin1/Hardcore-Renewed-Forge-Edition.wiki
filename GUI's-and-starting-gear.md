@@ -8,5 +8,7 @@ Once you spawn into the world you will be confronted with some new GUIs and item
 
 You will also spawn into the world with a ring and a necklace. The choice is yours to equip them in your curios slots or not.
 
-> *Fabric Only*
+***
+*Fabric Only*
+> 
 You will also see that you have an icon by your crafting menu. Clicking on that will open the PlayerEx GUI. This allows you to turn hard-earned XP into skill points. Using this wisely as it gets progressively harder to acquire them. 
