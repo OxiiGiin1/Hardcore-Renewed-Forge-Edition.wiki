@@ -4,9 +4,6 @@ In Regular Mode, you can choose to wear just your amulet, which will give you a 
 
 Alternatively, in _Cursed Mode_, you can choose to wear the ring, which will curse you with seven curses. These curses come with some benefits, but not many. You will still continue on your journey but with added difficulty.
 
-![](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/1.16.X/.github/the_project_screenshots/book_craft.png)
-
-
 ***
 
 
